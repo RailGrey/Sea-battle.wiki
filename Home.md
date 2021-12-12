@@ -10,4 +10,4 @@ Khashaev Rail - main and controller modules
 
 Fedin Matvey - model module
 
-Daniil Zabilskiy - visual and objects modules
+Daniil Zabilskiy - objects and model modules
